@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 Before trying any of these suggestions for the commonly faced issues, please make sure that your launcher and the game itself is at the latest version.
 
 The game's current version is **v2.0.1**, and the launcher's current version is **v2.0.1.1**.
@@ -10,7 +8,7 @@ The game's current version is **v2.0.1**, and the launcher's current version is 
 
 **A:** It seems like reinstalling [MSYS2](https://www.msys2.org/) and deleting the "sm64plus" folder fixes the issues for most people. Disabling your antivirus could also help in some cases.
 
-One other alternative you have is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game. You can also just compile the game manually, following the instructions from the Manual Building page. These instructions assume that you have some basic knowledge about how this stuff works.
+One other alternative you have is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game. You can also just compile the game manually, following the instructions from the [Manual Building](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) page. These instructions assume that you have some basic knowledge about how this stuff works.
 
 If these don't help, you can ask for help on our [Discord server](http://discord.mors-games.com/). **Don't ask for help without following these steps first, don't DM the server staff members with questions directly, and don't ask us for help about sm64pcBuilder2 or building manually.**
 
@@ -43,6 +41,12 @@ Also please remember that most of the time these issues are caused by MSYS2, so 
 ## **Q:** Some of the textures appear black and purple, how do I fix this?
 
 **A:** Hold "left", "right", and "backspace" keys down for 5 seconds in the title screen of the launcher. On non-Windows platforms, you can also try passing the path to the `gfx` directory as the first argument to the executable; by default, it's generated at `sm64plus/build/us_pc/gfx`.
+
+<be>
+
+## **Q:** How do I fix Mario being black?
+
+**A:** Reset your settings from the presets menu, within the launcher.
 
 <br>
 
