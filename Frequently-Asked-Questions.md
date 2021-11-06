@@ -42,7 +42,7 @@ Also please remember that most of the time these issues are caused by MSYS2, so 
 
 **A:** Hold "left", "right", and "backspace" keys down for 5 seconds in the title screen of the launcher. On non-Windows platforms, you can also try passing the path to the `gfx` directory as the first argument to the executable; by default, it's generated at `sm64plus/build/us_pc/gfx`.
 
-<be>
+<br>
 
 ## **Q:** How do I fix Mario being black?
 
