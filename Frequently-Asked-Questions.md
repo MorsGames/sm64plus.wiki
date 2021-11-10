@@ -100,7 +100,9 @@ There's also [another fork](https://github.com/djoslin0/sm64ex-coop) of the PC p
 
 **A:** Also no.
 
-These fan projects take a ton of effort to make, and are things I make during my free time. I can't really take on such a commitment just because a few people asked me to. If I'm already interested in making something, I'll probably make it eventually.
+These fan projects take a ton of effort to make, and are things I make during my free time. I can't really take on such a commitment just because a few people asked me to. If I'm already interested in making something, I'll probably make it eventually, _if it's possible_ that is.
+
+"If it's possible" is also the key phrase here. I based my work here on the existing SM64 PC Port and the SM64 Decompilation Project. Things like those simply don't really exist for most games, making my job way harder.
 
 <br>
 
