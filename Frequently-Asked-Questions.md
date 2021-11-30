@@ -1,6 +1,6 @@
 Before trying any of these suggestions for the commonly faced issues, please make sure that your launcher and the game itself are updated to the latest version.
 
-The game's current version is **v2.0.1**, and the launcher's current version is **v2.0.1.1**.
+The game's current version is **v2.1.0**, and the launcher's current version is **v2.1.0**.
 
 <br>
 
@@ -35,15 +35,7 @@ Please keep in mind that 3rd party controller button names not matching their de
 
 <br>
 
-## **Q:** Some of the textures appear black and purple, how do I fix this?
-
-**A:** Hold "left", "right", and "backspace" keys down for 5 seconds in the title screen of the launcher. That should automatically delete the `%LOCALAPPDATA%\SM64Plus\gfx` folder and replace the contents of it with the default textures. You can also delete that folder manually if you prefer to.
-
-On non-Windows platforms, you can also try passing the path to the `gfx` directory as the first argument to the executable; by default, it's generated at `sm64plus/build/us_pc/gfx`.
-
-<br>
-
-## **Q:** How do I fix only Mario himself being black?
+## **Q:** How do I fix only Mario appearing completely black?
 
 **A:** Reset your settings from the presets page. You can find it within the launcher's settings menu as the leftmost page.
 
@@ -65,11 +57,7 @@ On non-Windows platforms, you can also try passing the path to the `gfx` directo
 
 ## **Q:** Can I use mods made for other SM64 ports with this?
 
-**A:** You can install custom texture packs by copying the texture files to the `%LOCALAPPDATA%\SM64Plus\gfx` folder and replacing the existing texture files there.
-
-The folder layout and file names for the textures are the same as what most other PC port forks use. Also, if the texture pack you're using doesn't have segmented skybox textures, you won't be able to see any differences in how the skybox looks.
-
-As for custom models, you can install those easily using [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/).
+**A:** You can install custom texture packs by following the guide [here](https://github.com/MorsGames/sm64plus/wiki/Custom-Texture-Support). As for custom models, you can install those easily using [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/).
 
 There is no official support for other kinds of mods, including audio ones.
 
@@ -115,7 +103,9 @@ These fan projects are things I make during my free time, and they do take a lot
 
 ## **Q:** How do I access the hidden settings?
 
-**A:** Hold down backspace or select on the "Press Any Key" screen until the screen goes white.
+**A:** In the launcher there are a few pages of settings that are not normally accessible by default.
+
+To access them you have to hold down the backspace key (or the select button of your controller) on the disclaimer screen until the screen goes white. You will then get a message that tells you that you have enabled the hidden categories. You have to do this every time you run the launcher if you want to change any of those settings.
 
 <br>
 
