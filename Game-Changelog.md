@@ -1,3 +1,16 @@
+# v2.1.1 (25/01/2022):
+### Additions:
+- Added a new extra move, rolling from Super Mario Odyssey!
+- [Added partial support for MacOS](https://github.com/MorsGames/sm64plus/pull/51) thanks to [IlFalco1992](https://github.com/IlFalco1992). Please note that at the moment there are no guides for manually building the game for macOS, and the support for macOS won't be officially maintained after the release of this version. If the support breaks at some point you're free to make your own PR to help fix the issue.
+
+### Changes:
+- Custom textures are now enabled by default.
+
+### Fixes:
+- Fixed the custom textures not working properly.
+- Fixed the encore mode color changes not working with custom textures disabled. This reverts the behavior of the encore mode back to how it worked in earlier versions of the game if custom textures are disabled.
+- Fixed a minor visual issue with the "Invert Horizontal Camera Controls" and "Invert Vertical Camera Controls" settings in the launcher.
+
 # v2.1.0 (30/11/2021):
 ### Additions:
 - Added Kaze's "BLJ Everywhere" cheat upon popular request.
