@@ -1,3 +1,15 @@
+# v2.1.1 (25/01/2022):
+### Changes:
+- Custom textures are now enabled by default. You can disable them the same way you'd enable them before.
+- Removed the "Window Resize Fix" extension due to it being incompatible with the latest version of GameMaker Studio 2.
+- Tweaked some of the button holding down thresholds.
+- Made the cursor disappear in the fullscreen mode.
+- Made many small technical changes overall to make the installer work better under Linux. Please note that the Linux version of the launcher is still under development and there is no public release of it yet.
+### Installer:
+- Changed the installer visuals slightly.
+- Added more options to the uninstaller.
+- Made the uninstaller only delete the game files and not the entire folder the game is contained in.
+
 # v2.1.0 (30/11/2021):
 ### Installer:
 - SM64Plus now comes with a brand new installer that can either install the game to your system normally, or just extract the files to wherever you choose.
