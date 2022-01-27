@@ -53,19 +53,23 @@ Please keep in mind that 3rd party controller button names not matching their de
 
 **A:** Unfortunately, no. It's not possible to add support for ROM hacks without creating individual versions for every ROM hack out there.
 
+If you really need to play SM64 ROM hacks on the PC port, check [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this).
+
 <br>
 
 ## **Q:** Can I use mods made for other SM64 ports with this?
 
 **A:** You can install custom texture packs by following the guide [here](https://github.com/MorsGames/sm64plus/wiki/Custom-Texture-Support). As for custom models, you can install those easily using [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/).
 
-There is no official support for other kinds of mods, including audio ones.
+There is no official support for other kinds of mods, including audio ones. Check [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) to learn more about that.
 
 <br>
 
 ## **Q:** What about Render96?
 
 **A:** The official Render96 texture pack works with SM64Plus, with the exception of skybox textures. The models and other features of it are not supported.
+
+Once again maybe give [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) a read too.
 
 <br>
 
@@ -85,11 +89,11 @@ For other things, feel free to request anything from me on [Discord](http://disc
 
 Adding online multiplayer to any game is already a rather difficult task, but adding it to a game that's not already built with multiplayer in mind is even harder. So that alone would take as much effort as everything else that's already in this fork, combined.
 
-There's also [another fork](https://github.com/djoslin0/sm64ex-coop) of the PC port that aims to add online co-op into the game, so you might as well try that instead. That being said, I haven't tried it myself, nor know the people behind it so I can't say much else about it.
+There's also another fork of the PC port that aims to add online co-op into the game, so you might as well try that instead. Check [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) if you need a link.
 
 <br>
 
-## **Q:** Can you make a Mario Sunshine Plus / Ocarina of Time Plus / \*insert game here\* Plus?
+## **Q:** Can you make a Super Mario Sunshine Plus / Ocarina of Time Plus / \*insert game here\* Plus?
 
 **A:** Also no.
 
@@ -100,6 +104,29 @@ These fan projects are things I make during my free time, and they do take a lot
 <br>
 
 # Other
+
+## **Q:** What is the best version of the PC port? Is it this?
+
+**A:** Not exactly. There are multiple forks of the original PC port of Super Mario 64, and they all make different changes to the base game for different purposes.
+
+The main purpose of SM64Plus is to have an easy way to play the game with QoL improvements that would make it much more enjoyable and accessible in today's gaming landscape, all the while keeping things relatively faithful to the original N64 version. One of my goals was doing all that all the while giving the player full control over what those improvements are. If you want you can even make the game even closer to the original N64 version than [sm64-port](https://github.com/sm64-port/sm64-port).
+
+Because of this, there are much better forks out there with different focuses compared to SM64Plus.
+
+To heavily simply...
+- **For casual playthroughs:** SM64Plus or [sm64ex](https://github.com/sm64pc/sm64ex)
+- **For modding:** [sm64ex](https://github.com/sm64pc/sm64ex) or [Moon64](https://github.com/UnderVolt/Moon64)
+- **For best visuals:** [Render96ex](https://github.com/Render96/Render96ex) or [sm64rt](https://github.com/DarioSamo/sm64rt)
+- **For playing ROM Hacks:** [sm64ex-alo](https://github.com/AloXado320/sm64ex-alo)
+- **For multiplayer:** [sm64ex-coop](https://github.com/djoslin0/sm64ex-coop)
+- **For creating machinimas:** [Saturn](https://github.com/Llennpie/Saturn)
+- **For a more vanilla experience:** SM64Plus (With the Vanilla preset)
+
+You can install all these with [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/).
+
+_(Disclaimer: I am only sort of a contributor for Render96ex, and am not associated with the rest at all. Don't blame me if anything happens with them!)_
+
+<br>
 
 ## **Q:** How do I access the hidden settings?
 
