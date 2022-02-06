@@ -4,7 +4,13 @@ The game's current version is **v2.1.0**, and the launcher's current version is 
 
 <br>
 
+***
+
+<br>
+
 # Technical Issues & Troubleshooting
+
+<br>
 
 ## **Q:** I can't build. I'm getting an error!
 
@@ -47,7 +53,13 @@ Please keep in mind that 3rd party controller button names not matching their de
 
 <br>
 
+***
+
+<br>
+
 # Modding / Hacks
+
+<br>
 
 ## **Q:** Can I use ROM hacks with this?
 
@@ -59,21 +71,29 @@ If you really need to play SM64 ROM hacks on the PC port, check [this question](
 
 ## **Q:** Can I use mods made for other SM64 ports with this?
 
-**A:** You can install custom texture packs by following the guide [here](https://github.com/MorsGames/sm64plus/wiki/Custom-Texture-Support). As for custom models, you can install those easily using [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/).
+**A:** You can install custom texture packs by following the guide [here](https://github.com/MorsGames/sm64plus/wiki/Custom-Texture-Support). As for custom models, you can install those easily using [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) but they are not officially supported.
 
-There is no official support for other kinds of mods, including audio ones. Check [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) to learn more about that.
+There is no direct support for other kinds of mods, including audio packs. Check [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) to learn more about the reasoning behind that.
 
 <br>
 
-## **Q:** What about Render96?
+## **Q:** What about Render96? Can I use it with SM64Plus?
 
-**A:** The official Render96 texture pack works with SM64Plus, with the exception of skybox textures. The models and other features of it are not supported.
+**A:** Short answer: No.
+
+Long answer: The official Render96 texture pack kind of works with SM64Plus, only with the exception of skybox textures. The models and other features of it are not supported.
 
 Once again maybe give [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) a read too.
 
 <br>
 
+***
+
+<br>
+
 # Suggestions
+
+<br>
 
 ## **Q:** Can you add \*insert feature here\*?
 
@@ -89,7 +109,7 @@ For other things, feel free to request anything from me on [Discord](http://disc
 
 Adding online multiplayer to any game is already a rather difficult task, but adding it to a game that's not already built with multiplayer in mind is even harder. So that alone would take as much effort as everything else that's already in this fork, combined.
 
-There's also another fork of the PC port that aims to add online co-op into the game, so you might as well try that instead. Check [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) if you need a link.
+There's another fork of the PC port that aims to add online co-op into the game, so you might as well give that a try instead. Check [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) if you need a link.
 
 <br>
 
@@ -103,26 +123,32 @@ These fan projects are things I make during my free time, and they do take a lot
 
 <br>
 
+***
+
+<br>
+
 # Other
+
+<br>
 
 ## **Q:** What is the best version of the PC port? Is it this?
 
-**A:** Not exactly. There are multiple forks of the original PC port of Super Mario 64, and they all make different changes to the base game for different purposes.
+**A:** Not exactly. There are multiple forks of the original PC port of Super Mario 64, and they all make different changes to the base game with different goals in mind.
 
-The main purpose of SM64Plus is to have an easy way to play the game with QoL improvements that would make it much more enjoyable and accessible in today's gaming landscape, all the while keeping things relatively faithful to the original N64 version. One of my goals was doing all that all the while giving the player full control over what those improvements are. If you want you can even make the game even closer to the original N64 version than [sm64-port](https://github.com/sm64-port/sm64-port).
+The main goal of SM64Plus is to have an easy way to play the game with modern QoL improvements while keeping things relatively faithful to the original N64 version. One of my other goals was doing all that all the while giving the player full control over what those improvements are, which is not something you can find in other ports. If you want you can even make the game look and behave even closer to the original N64 version than the original port ever did.
 
-Because of this, there are much better forks out there with different focuses compared to SM64Plus.
+Because of this, however, SM64Plus is rather lacking in a few areas. As mentioned in other answers the mod support is rather limited, there are very few graphical enhancements, and there's no extra content beyond some extra game modes (like Permadeath) that are thrown in as a bonus. But thankfully there are quite a few other forks of the original SM64 PC port out there, with different focuses compared to SM64Plus.
 
 To heavily simply...
-- **For casual playthroughs:** SM64Plus or [sm64ex](https://github.com/sm64pc/sm64ex)
-- **For modding:** [sm64ex](https://github.com/sm64pc/sm64ex) or [Moon64](https://github.com/UnderVolt/Moon64)
-- **For best visuals:** [Render96ex](https://github.com/Render96/Render96ex) or [sm64rt](https://github.com/DarioSamo/sm64rt)
-- **For playing ROM Hacks:** [sm64ex-alo](https://github.com/AloXado320/sm64ex-alo)
-- **For multiplayer:** [sm64ex-coop](https://github.com/djoslin0/sm64ex-coop)
-- **For creating machinimas:** [Saturn](https://github.com/Llennpie/Saturn)
-- **For a more vanilla experience:** SM64Plus (With the Vanilla preset)
+- **For casual playthroughs:** SM64Plus. Alternatively [sm64ex](https://github.com/sm64pc/sm64ex) or [sm64ex-alo](https://github.com/AloXado320/sm64ex-alo).
+- **For modding:** [sm64ex](https://github.com/sm64pc/sm64ex) or [sm64ex-alo](https://github.com/AloXado320/sm64ex-alo). [Moon64](https://github.com/UnderVolt/Moon64) is rather promising as well.
+- **For best visuals:** [Render96ex](https://github.com/Render96/Render96ex) or [sm64rt](https://github.com/DarioSamo/sm64rt).
+- **For playing ROM Hacks:** Different branches and forks of [jesusyoshi54/sm64ex-alo](https://github.com/jesusyoshi54/sm64ex-alo).
+- **For multiplayer:** [sm64ex-coop](https://github.com/djoslin0/sm64ex-coop).
+- **For creating machinimas:** [Saturn](https://github.com/Llennpie/Saturn).
+- **For a more vanilla experience:** SM64Plus with the Vanilla preset, or just an emulator.
 
-You can install all these with [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/).
+You can install most of these with [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/).
 
 _(Disclaimer: I am only sort of a contributor for Render96ex, and am not associated with the rest at all. Don't blame me if anything happens with them!)_
 
