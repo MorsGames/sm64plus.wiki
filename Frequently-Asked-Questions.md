@@ -14,9 +14,9 @@ The game's current version is **v2.1.0**, and the launcher's current version is 
 
 ## **Q:** I can't build. I'm getting an error!
 
-**A:** It seems like reinstalling [MSYS2](https://www.msys2.org/) and deleting the "sm64plus" folder fixes the issues for most people. Disabling your antivirus could also help in some cases.
+**A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of antiviruses interfering with the building process, so disabling your antivirus software could also help.
 
-One other alternative you have is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game. You can also just compile the game manually, following the instructions from the [Manual Building](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) page. These instructions assume that you have some basic knowledge about how this stuff works.
+One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very straightforward process as well. You can also just build the game manually, following the instructions from the [Manual Building](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) page. These instructions assume that you have some basic knowledge about how this stuff works, however, and aren't written for complete beginners.
 
 If these don't help, you can ask for help on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. We can't really help you much on that beyond what was already suggested here.
 
@@ -24,9 +24,11 @@ If you do decide to join and ask for help though, **do not ask for help without 
 
 <br>
 
-## **Q:** I could build, but the game doesn't launch.
+## **Q:** I could build, but the game doesn't launch when I choose Start Game.
 
-**A:** Try restarting your computer. If that makes no difference you can try rebuilding the game from the main menu, using the "Update" option. If that doesn't work, just start over with the whole building process.
+**A:** Try restarting your computer. If that makes no difference head to `GAME DIRECTORY/sm64plus/build/us_pc/` and try opening the executable there directly.
+
+If you get an error about the game not supporting your PC you can try rebuilding the game from the main menu, using the "Update" option. If that also doesn't work, you can try the solutions from the question above.
 
 <br>
 
@@ -34,10 +36,12 @@ If you do decide to join and ask for help though, **do not ask for help without 
 
 **A:** The game supports many different types of controllers, but it's impossible to have 100% compatibility with all of them. Here are a few things you can try:
 
-- You can add the game to your Steam library, which seems to make most controllers work. 
-- You can use tools like DS4Windows, BetterJoyForCemu, or 360ce to map them to Xinput, which should also work.
+- You can add the game to your Steam library, which seems to make most controllers work.
+- You can use tools like DS4Windows, BetterJoyForCemu, and 360ce to map them to Xinput.
 
-Please keep in mind that 3rd party controller button names not matching their descriptions in the launcher is normal. Just remap your buttons according to that.
+That being said, this is mostly an issue with the older versions of the game, and most controllers should get detected and work automatically.
+
+Please keep in mind that 3rd party controller button names not matching their descriptions in the input config menu is normal. Just remap your buttons according to that.
 
 <br>
 
@@ -97,7 +101,7 @@ Once again maybe give [this question](#q-what-is-the-best-version-of-the-pc-port
 
 ## **Q:** Can you add \*insert feature here\*?
 
-**A:** It depends. I try not to add new assets, like new models, textures, etc., and just use the ones provided by the ROM. I also try not to modify the levels just to keep the scope of the project small.
+**A:** It depends. I try to limit myself and only use the assets that are provided by the ROM itself, like the models, textures, etc. There are also certain things that I cannot change without making those changes permanent and not toggleable, like the level design.
 
 For other things, feel free to request anything from me on [Discord](http://discord.mors-games.com/), if I like the idea I might add it in eventually with an update.
 
@@ -117,9 +121,9 @@ There's another fork of the PC port that aims to add online co-op into the game,
 
 **A:** Also no.
 
-These fan projects are things I make during my free time, and they do take a lot of effort to make. I can't really take on such a commitment just because a few people asked me to. If I'm already interested in making something, I'll probably make it eventually, _if it's possible_ that is.
+These fan projects are things I make during my free time, and they do take a lot of effort to make. I can't really take on such a commitment just because a few people asked me to. If I'm already interested in making something, I'll probably make it eventually, if it's possible that is.
 
-"If it's possible" is also the key phrase here. I based my work here on the existing SM64 PC Port and the SM64 Decompilation Project. Things like those simply don't really exist for most games, making my job way harder.
+"If it's possible" is the key phrase here. I based my work here on the existing [SM64 PC Port](https://github.com/sm64-port/sm64-port) and the [SM64 Decompilation Project](https://github.com/n64decomp/sm64). Things like those don't really exist for most games.
 
 <br>
 
@@ -140,8 +144,8 @@ The main goal of SM64Plus is to have an easy way to play the game with modern Qo
 Because of this, however, SM64Plus is rather lacking in a few areas. As mentioned in other answers the mod support is rather limited, there are very few graphical enhancements, and there's no extra content beyond some extra game modes (like Permadeath) that are thrown in as a bonus. But thankfully there are quite a few other forks of the original SM64 PC port out there, with different focuses compared to SM64Plus.
 
 To heavily simply...
-- **For casual playthroughs:** SM64Plus. Alternatively [sm64ex](https://github.com/sm64pc/sm64ex) or [sm64ex-alo](https://github.com/AloXado320/sm64ex-alo).
-- **For modding:** [sm64ex](https://github.com/sm64pc/sm64ex) or [sm64ex-alo](https://github.com/AloXado320/sm64ex-alo). [Moon64](https://github.com/UnderVolt/Moon64) is rather promising as well.
+- **For casual playthroughs:** SM64Plus, but most other ports are also good for casual playthroughs.
+- **For modding:** [sm64ex](https://github.com/sm64pc/sm64ex), [sm64ex-alo](https://github.com/AloXado320/sm64ex-alo), or [Moon64](https://github.com/UnderVolt/Moon64).
 - **For best visuals:** [Render96ex](https://github.com/Render96/Render96ex) or [sm64rt](https://github.com/DarioSamo/sm64rt).
 - **For playing ROM Hacks:** Different branches and forks of [jesusyoshi54/sm64ex-alo](https://github.com/jesusyoshi54/sm64ex-alo).
 - **For multiplayer:** [sm64ex-coop](https://github.com/djoslin0/sm64ex-coop).
@@ -164,7 +168,7 @@ To access them you have to hold down the backspace key (or the select button of 
 
 ## **Q:** Can I have the logo of the game?
 
-**A:** [Sure.](https://cdn.discordapp.com/attachments/828684639618203688/828756298643931176/sm64plus-centred.png) Shoutouts to [Benial](https://twitter.com/Benial17) for doing such a good job with it. :)
+**A:** [There you go!](https://cdn.discordapp.com/attachments/828684639618203688/828756298643931176/sm64plus-centred.png) Full credit goes to [Benial](https://twitter.com/Benial17) for it, he did an amazing job. :)
 
 <br>
 
