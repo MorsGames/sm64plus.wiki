@@ -180,12 +180,18 @@ To access them you have to hold down the backspace key (or the select button of 
 
 ## **Q:** Is your game safe?
 
-**A:** Yeah. If your antivirus is giving you any warnings, it's most likely false. You especially shouldn't trust Chrome as it tends to mark things as suspicious very often for very little reason.
+**A:** As long as you've downloaded the launcher from MFGG, yeah absolutely!
+
+If your antivirus is giving you any warnings, it's most likely false. You especially shouldn't trust Chrome as it tends to mark things as suspicious often for little to no reason.
+
+That being said, you're still downloading something off of the internet, so it's a good thing to be careful.
 
 <br>
 
 ## **Q:** Will Nintendo take this game down?
 
-**A:** Nintendo hasn't taken down any of the other PC port forks yet, so I doubt it.
+**A:** Nintendo hasn't taken down the repositories of any of the other PC port forks yet, so I doubt it.
+
+They _did_ take down compiled assemblies before, hence why with SM64Plus you have to build the game yourself, using an original ROM file of the game.
 
 [There's also this Twitter thread to consider.](https://twitter.com/OfficialMFGG/status/1121019925521489920)
