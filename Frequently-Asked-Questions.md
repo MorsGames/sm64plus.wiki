@@ -1,6 +1,6 @@
 Before trying any of these suggestions for the commonly faced issues, please make sure that your launcher and the game itself are updated to the latest version.
 
-The game's current version is **v2.1.0**, and the launcher's current version is **v2.1.0**.
+The game's current version is **v2.1.1**, and the launcher's current version is **v2.1.1**.
 
 <br>
 
