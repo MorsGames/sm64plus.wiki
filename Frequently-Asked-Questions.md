@@ -39,7 +39,7 @@ If you get an error about the game not supporting your PC you can try rebuilding
 - You can add the game to your Steam library, which seems to make most controllers work.
 - You can use tools like DS4Windows, BetterJoyForCemu, and 360ce to map them to Xinput.
 
-That being said, this is mostly an issue with the older versions of the game, and most controllers should get detected and work automatically.
+That being said, this is mostly an issue with the older versions of the game, and most controllers should get detected and work automatically in version 2.0 and above.
 
 Please keep in mind that 3rd party controller button names not matching their descriptions in the input config menu is normal. Just remap your buttons according to that.
 
