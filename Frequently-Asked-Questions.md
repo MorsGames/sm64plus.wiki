@@ -45,6 +45,14 @@ Please keep in mind that 3rd party controller button names not matching their de
 
 <br>
 
+## **Q:** Some of the textures appear black and purple, how do I fix this?
+
+**A:** Hold "left", "right", and "backspace" keys down for 5 seconds in the title screen of the launcher. That should automatically delete the `%LOCALAPPDATA%\SM64Plus\gfx` folder and replace the contents of it with the default textures. You can also delete that folder manually if you prefer to do so.
+
+On non-Windows platforms, you can also try passing the path to the `gfx` directory as the first argument to the executable; by default, it's generated at `sm64plus/build/us_pc/gfx`.
+
+<br>
+
 ## **Q:** How do I fix only Mario appearing completely black?
 
 **A:** Reset your settings from the presets page. You can find it within the launcher's settings menu as the leftmost page.
@@ -137,14 +145,16 @@ These fan projects are things I make during my free time, and they do take a lot
 
 ## **Q:** What is the best version of the PC port? Is it this?
 
-**A:** Not exactly. There are multiple forks of the original PC port of Super Mario 64, and they all make different changes to the base game with different goals in mind.
+**A:** Not exactly. There are multiple forks (different versions made by different people) of the original PC port of Super Mario 64, and they all make different changes to the base game with different goals in mind.
 
-The main goal of SM64Plus is to have an easy way to play the game with modern QoL improvements while keeping things relatively faithful to the original N64 version. One of my other goals was doing all that all the while giving the player full control over what those improvements are, which is not something you can find in other ports. If you want you can even make the game look and behave even closer to the original N64 version than the original port ever did.
+The main goal of SM64Plus is to have an easy way to play the game with many modern QoL improvements while keeping things relatively faithful to the original N64 version. One of my other goals was doing all that all the while giving the player full control over what those improvements are, which is not something you can find in other forks. If you want you can even make the game look and behave even closer to the original N64 version than any of the other forks ever did.
 
-Because of this, however, SM64Plus is rather lacking in a few areas. As mentioned in other answers the mod support is rather limited, there are very few graphical enhancements, and there's no extra content beyond some extra game modes (like Permadeath) that are thrown in as a bonus. But thankfully there are quite a few other forks of the original SM64 PC port out there, with different focuses compared to SM64Plus.
+Because of this, however, SM64Plus is rather lacking in a few areas. As mentioned in other answers the mod support is rather limited, there are very few graphical enhancements, and there's no extra content beyond some extra game modes that are only thrown in as bonuses. In addition, I went for a more "quantity over scope (but not quality)" approach here so there's a limit of how complex a setting can be, which prevents me from adding every possible QoL update into this fork.
+
+Thankfully though, there are quite a few other forks of the original SM64 PC port out there, with different goals compared to SM64Plus.
 
 To heavily simply...
-- **For casual playthroughs:** SM64Plus, but most other ports are also good for casual playthroughs.
+- **For casual playthroughs:** SM64Plus, but the other forks mentioned here are also good.
 - **For modding:** [sm64ex](https://github.com/sm64pc/sm64ex), [sm64ex-alo](https://github.com/AloXado320/sm64ex-alo), or [Moon64](https://github.com/UnderVolt/Moon64).
 - **For best visuals:** [Render96ex](https://github.com/Render96/Render96ex) or [sm64rt](https://github.com/DarioSamo/sm64rt).
 - **For playing ROM Hacks:** Different branches and forks of [jesusyoshi54/sm64ex-alo](https://github.com/jesusyoshi54/sm64ex-alo).
