@@ -8,6 +8,26 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 <br>
 
+# General
+
+<br>
+
+## **Q:** How do I install/build the game?
+
+**A:** Run the installer, do what it says. Once it's done run the launcher, and do what it also says. It's way easier than you think.
+
+<br>
+
+## **Q:** How do I update the game?
+
+**A:** Install the latest version of the game on top of your existing installation. Your save file will be fine.
+
+<br>
+
+***
+
+<br>
+
 # Technical Issues & Troubleshooting
 
 <br>
@@ -18,9 +38,9 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very straightforward process as well. You can also just build the game manually, following the instructions from the [Manual Building](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) page. These instructions assume that you have some basic knowledge about how this stuff works, however, and aren't written for complete beginners.
 
-If these don't help, you can ask for help on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. We can't really help you much on that beyond what was already suggested here.
+If these don't help, you can ask for help on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. In such cases we won't be able to really help you much beyond what was already suggested here.
 
-If you do decide to join and ask for help though, **do not ask for help without following these steps first, do not DM the server staff members with questions directly, and do not ask us for help about sm64pcBuilder2 or building manually.**
+If you do decide to join and ask for help though, **do not ask for help without following these steps first, do not DM the server staff members with questions directly, be descriptive about your issue beyond "I get an error", and most do not ask us for help about issues with sm64pcBuilder2 or building manually.**
 
 <br>
 
@@ -184,7 +204,13 @@ To access them you have to hold down the backspace key (or the select button of 
 
 ## **Q:** Is there Linux or Mac support?
 
-**A:** The game can be manually compiled for Linux, and a Linux version of the launcher is currently planned. There's not going to be any official Mac support.
+**A:** The game can be manually compiled for Linux and Mac, and a Linux version of the launcher is currently planned. The Mac support, however, is still currently in need of additional testing and lacks a build guide.
+
+<br>
+
+## **Q:** Can I play the game on a console via homebrew?
+
+**A:** Not yet.
 
 <br>
 
