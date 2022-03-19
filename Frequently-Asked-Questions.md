@@ -14,13 +14,19 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 ## **Q:** How do I install/build the game?
 
-**A:** Run the installer, do what it says. Once it's done run the launcher, and do what it also says. It's way easier than you think.
+**A:** Run the installer, do what it says. Once it's done run the launcher, and do what it also says. It's way easier than you might think!
 
 <br>
 
 ## **Q:** How do I update the game?
 
-**A:** Install the latest version of the game on top of your existing installation. Your save file will be fine.
+**A:** You can safely install the latest version of the game on top of your existing installation. Your save file and existing settings will be fine.
+
+<br>
+
+## **Q:** It's showing me a bunch of text on a black screen, some of it says "warning". Is that normal?
+
+**A:** Yeah, it's building the game. You just have to be patient and wait until it's done.
 
 <br>
 
@@ -44,7 +50,7 @@ If you do decide to join and ask for help though, **do not ask for help without 
 
 <br>
 
-## **Q:** I could build, but the game doesn't launch when I choose Start Game.
+## **Q:** I could get to the main menu, but the game doesn't launch when I choose "Start Game".
 
 **A:** Try restarting your computer. If that makes no difference head to `GAME DIRECTORY/sm64plus/build/us_pc/` and try opening the executable there directly.
 
@@ -81,7 +87,7 @@ On non-Windows platforms, you can also try passing the path to the `gfx` directo
 
 ## **Q:** The game is running too fast!
 
-**A:** You can try switching to the OpenGL graphics backend from the launcher. Alternatively, you can also try to limit the game's FPS using Nvidia's control panel or other 3rd party tools. Make sure that you limit `sm64.us.f3dex2e.exe`'s frame rate, and not the launcher's.
+**A:** You can try switching to the OpenGL graphics backend from the launcher. Alternatively, you can also try to limit the game's FPS using Nvidia's control panel or other 3rd party tools. Make sure that you limit `sm64.us.f3dex2e.exe`'s frame rate, and not `Super Mario 64 Plus.exe`'s.
 
 <br>
 
@@ -199,6 +205,12 @@ To access them you have to hold down the backspace key (or the select button of 
 ## **Q:** Can I have the logo of the game?
 
 **A:** [There you go!](https://cdn.discordapp.com/attachments/828684639618203688/828756298643931176/sm64plus-centred.png) Full credit goes to [Benial](https://twitter.com/Benial17) for it, he did an amazing job. :)
+
+<br>
+
+## **Q:** Where can I listen to the launcher music?
+
+**A:** [It's available on SoundCloud.](https://soundcloud.com/catonator-1/menu-theme-super-mario-64-plus) I held [Catonator](https://www.catonator.net/) hostage and forced him to compose this for me. I keep him in my basement and only feed him whenever he composes a new song for me. So far he seems to be still alive.
 
 <br>
 
