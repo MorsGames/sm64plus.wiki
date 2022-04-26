@@ -2,6 +2,35 @@ Before trying any of these suggestions for the commonly faced issues, please mak
 
 The game's current version is **v2.1.1**, and the launcher's current version is **v2.1.1**.
 
+- [General](#general)
+  - [How do I install/build the game?](#q-how-do-i-installbuild-the-game)
+  - [How do I update the game?](#q-how-do-i-update-the-game)
+  - [It's showing me a bunch of text on a black screen, some of it says "warning". Is that normal?](#q-its-showing-me-a-bunch-of-text-on-a-black-screen-some-of-it-says-warning-is-that-normal)
+- [Technical Issues & Troubleshooting](#technical-issues--troubleshooting)
+  - [I can't build. I'm getting an error!](#q-i-cant-build-im-getting-an-error)
+  - [I could get to the main menu, but the game doesn't launch when I choose "Start Game".](#q-i-could-get-to-the-main-menu-but-the-game-doesnt-launch-when-i-choose-start-game)
+  - [My controller doesn't work in the game. What do I do?](#q-my-controller-doesnt-work-in-the-game-what-do-i-do)
+  - [Some of the textures appear black and purple, how do I fix this?](#q-some-of-the-textures-appear-black-and-purple-how-do-i-fix-this)
+  - [How do I fix only Mario appearing completely black?](#q-how-do-i-fix-only-mario-appearing-completely-black)
+  - [The game is running too fast!](#q-the-game-is-running-too-fast)
+- [Modding / Hacks](#modding--hacks)
+  - [Can I use ROM hacks with this?](#q-can-i-use-rom-hacks-with-this)
+  - [Can I use mods made for other SM64 ports with this?](#q-can-i-use-mods-made-for-other-sm64-ports-with-this)
+  - [What about Render96? Can I use it with SM64Plus?](#q-what-about-render96-can-i-use-it-with-sm64plus)
+- [Suggestions](#suggestions)
+  - [Can you add \*insert feature here\*?](#q-can-you-add-insert-feature-here)
+  - [Can you add online multiplayer?](#q-can-you-add-online-multiplayer)
+  - [Can you make a Super Mario Sunshine Plus / Ocarina of Time Plus / \*insert game here\* Plus?](#q-can-you-make-a-super-mario-sunshine-plus--ocarina-of-time-plus--insert-game-here-plus)
+- [Other](#other)
+  - [What is the best version of the PC port? Is it this?](#q-what-is-the-best-version-of-the-pc-port-is-it-this)
+  - [How do I access the hidden settings?](#q-how-do-i-access-the-hidden-settings)
+  - [Can I have the logo of the game?](#q-can-i-have-the-logo-of-the-game)
+  - [Where can I listen to the launcher music?](#q-where-can-i-listen-to-the-launcher-music)
+  - [Is there Linux or Mac support?](#q-is-there-linux-or-mac-support)
+  - [Can I play the game on a console via homebrew?](#q-can-i-play-the-game-on-a-console-via-homebrew)
+  - [Is your game safe?](#q-is-your-game-safe)
+  - [Will Nintendo take this game down?](#q-will-nintendo-take-this-game-down)
+
 <br>
 
 ***
@@ -14,7 +43,7 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 ## **Q:** How do I install/build the game?
 
-**A:** Run the installer, do what it says. Once it's done run the launcher, and do what it also says. It's way easier than you might think!
+**A:** Run the installer, do what it says. Once it's done run the launcher, and do what that says as well. It's way easier than you might think!
 
 <br>
 
@@ -40,7 +69,7 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 ## **Q:** I can't build. I'm getting an error!
 
-**A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of antiviruses interfering with the building process, so disabling your antivirus software could also help.
+**A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of certain antivirus software (like Avast) interfering with the building process, so disabling your antivirus temporarily could also help. If you're not comfortable with doing that, [give this question a look.](#q-is-your-game-safe)
 
 One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very straightforward process as well. You can also just build the game manually, following the instructions from the [Manual Building](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) page. These instructions assume that you have some basic knowledge about how this stuff works, however, and aren't written for complete beginners.
 
@@ -62,10 +91,9 @@ If you get an error about the game not supporting your PC you can try rebuilding
 
 **A:** The game supports many different types of controllers, but it's impossible to have 100% compatibility with all of them. Here are a few things you can try:
 
-- You can add the game to your Steam library, which seems to make most controllers work.
-- You can use tools like DS4Windows, BetterJoyForCemu, and 360ce to map them to Xinput.
-
-That being said, this is mostly an issue with the older versions of the game, and most controllers should get detected and work automatically in version 2.0 and above.
+- Make sure that you have the latest version of the game.
+- Add the game to your Steam library, which seems to make most controllers work.
+- Ask Google. If you have a controller that's not made to be used on PC (like a DualShock 2, Wii Remote, or a Wii U Gamepad) then there isn't much we can do.
 
 Please keep in mind that 3rd party controller button names not matching their descriptions in the input config menu is normal. Just remap your buttons according to that.
 
@@ -232,14 +260,14 @@ To access them you have to hold down the backspace key (or the select button of 
 
 If your antivirus is giving you any warnings, it's most likely false. You especially shouldn't trust Chrome as it tends to mark things as suspicious often for little to no reason.
 
-That being said, you're still downloading something off of the internet, so it's a good thing to be careful.
+That being said, nobody is forcing you to play this game, so if you don't trust it then you don't have to play it.
 
 <br>
 
 ## **Q:** Will Nintendo take this game down?
 
-**A:** Nintendo hasn't taken down the repositories of any of the other PC port forks yet, so I doubt it.
+**A:** Nintendo hasn't taken down the repositories of any of the other PC port forks yet, and it's been over a year since the release of this fork, so I doubt it, but cannot say anything for sure.
 
-They _did_ take down compiled assemblies before, hence why with SM64Plus you have to build the game yourself, using an original ROM file of the game.
+They _did_ take down compiled assemblies before though, hence why with SM64Plus you have to build the game yourself, using an original ROM file of the game.
 
 [There's also this Twitter thread to consider.](https://twitter.com/OfficialMFGG/status/1121019925521489920)
