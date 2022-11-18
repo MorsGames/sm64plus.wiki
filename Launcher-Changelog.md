@@ -1,3 +1,22 @@
+# v3.0.0 (18/11/2022):
+### General:
+- Made the launcher fully compatible with Linux.
+- Added a launcher settings page where you can now set the launcher to close upon starting the game, or start the game automatically when you open the launcher.
+- Completely overhauled the way controller button mapping works. Now you have to assign buttons to actions, not the other way around. This should make it much easier to remap non-standard controllers for the game.
+- Made the launcher update and rebuild the game automatically whenever a launcher update is detected.
+- Made the launcher skip the ROM selecting step during building if a ROM file is already detected.
+- Reworded the text during the building process slightly.
+- Made the launcher load the recommended preset value when a setting is missing from the settings file. This should fix many issues caused by upgrading the game from older versions.
+- Optimized the launcher, making it run better on lower-end systems.
+- Made various other small improvements to the launcher, mainly having to do with general visual polish.
+
+### Fixes:
+- Fixed incorrect preset loading behavior and reverted it back to how it functioned prior to v2.1.0.
+- Made the launcher properly reload settings after closing the game.
+- Fixed the menu position incorrectly moving around when you minimize the launcher window while it's in fullscreen.
+- Fixed the launched game appearing behind the launcher window.
+- Fixed many more minor bugs.
+
 # v2.1.1 (25/01/2022):
 ### Changes:
 - Custom textures are now enabled by default. You can disable them the same way you'd enable them before.
