@@ -1,3 +1,8 @@
+# v3.0.1 (18/11/2022):
+
+### Fixes:
+- Fixed a debug setting always being enabled.
+
 # v3.0.0 (18/11/2022):
 
 ### Additions:
