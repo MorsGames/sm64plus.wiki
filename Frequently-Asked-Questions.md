@@ -7,7 +7,8 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
   - [How do I update the game?](#q-how-do-i-update-the-game)
   - [It's showing me a bunch of text on a black screen, some of it says "warning". Is that normal?](#q-its-showing-me-a-bunch-of-text-on-a-black-screen-some-of-it-says-warning-is-that-normal)
 - [Technical Issues & Troubleshooting](#technical-issues--troubleshooting)
-  - [I can't build. I'm getting an error!](#q-i-cant-build-im-getting-an-error)
+  - [I can't build and I'm on Windows. I'm getting an error!](#q-i-cant-build-and-im-on-windows-im-getting-an-error)
+  - [I can't build and I'm on Steam Deck!](#q-i-cant-build-and-im-on-steam-deck)
   - [I could get to the main menu, but the game doesn't launch when I choose "Start Game".](#q-i-could-get-to-the-main-menu-but-the-game-doesnt-launch-when-i-choose-start-game)
   - [My controller doesn't work in the game. What do I do?](#q-my-controller-doesnt-work-in-the-game-what-do-i-do)
   - [Some of the textures appear black and purple, how do I fix this?](#q-some-of-the-textures-appear-black-and-purple-how-do-i-fix-this)
@@ -43,7 +44,7 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 ## **Q:** How do I install/build the game?
 
-**A:** Run the installer, do what it says. Once it's done run the launcher, and do what that says as well. It's way easier than you might think!
+**A:** Run the installer, and do what it says. Once it's done run the launcher, and do what that says as well. It's way easier than you might think!
 
 <br>
 
@@ -67,7 +68,7 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 <br>
 
-## **Q:** I can't build. I'm getting an error!
+## **Q:** I can't build and I'm on Windows. I'm getting an error!
 
 **A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of certain antivirus software (like Avast) interfering with the building process, so disabling your antivirus temporarily could also help. If you're not comfortable with doing that, [give this question a look.](#q-is-your-game-safe)
 
@@ -76,6 +77,12 @@ One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuild
 If these don't help, you can ask for help on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. In such cases we won't be able to really help you much beyond what was already suggested here.
 
 If you do decide to join and ask for help though, **do not ask for help without following these steps first, do not DM the server staff members with questions directly, be descriptive about your issue beyond "I get an error", and most do not ask us for help about issues with sm64pcBuilder2 or building manually.**
+
+<br>
+
+## **Q.** I can't build and I'm on Steam Deck!
+
+**A:** It turns out Steam Deck doesn't really come with all the build tools needed. Unfortunately, I don't really have one, so at the moment I don't have a solution for how to make it work. If you have another computer with Linux installed you can build the game there and move the files over, however.
 
 <br>
 
@@ -93,7 +100,7 @@ If you get an error about the game not supporting your PC you can try rebuilding
 
 - Make sure that you have the latest version of the game.
 - Add the game to your Steam library, which seems to make most controllers work.
-- Ask Google. If you have a controller that's not made to be used on PC (like a DualShock 2, Wii Remote, or a Wii U Gamepad) then there isn't much we can do.
+- Ask Google. If you have a controller that was not made to be used on PC (like a DualShock 2, Wii Remote, or a Wii U Gamepad) then there isn't much we can do.
 
 Please keep in mind that 3rd party controller button names not matching their descriptions in the input config menu is normal. Just remap your buttons according to that.
 
@@ -101,7 +108,7 @@ Please keep in mind that 3rd party controller button names not matching their de
 
 ## **Q:** Some of the textures appear black and purple, how do I fix this?
 
-**A:** Hold "left", "right", and "backspace" keys down for 5 seconds in the title screen of the launcher. That should automatically delete the `%LOCALAPPDATA%\SM64Plus\gfx` folder and replace the contents of it with the default textures. You can also delete that folder manually if you prefer to do so.
+**A:** Try deleting the `%LOCALAPPDATA%\SM64Plus\gfx` folder.
 
 On non-Windows platforms, you can also try passing the path to the `gfx` directory as the first argument to the executable; by default, it's generated at `sm64plus/build/us_pc/gfx`.
 
