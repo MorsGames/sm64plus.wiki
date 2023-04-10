@@ -1,9 +1,9 @@
 Before trying any of these suggestions for the commonly faced issues, please make sure that your launcher and the game itself are updated to the latest version.
 
-The game's current version is **v2.1.1**, and the launcher's current version is **v2.1.1**.
+The game's current version is **v2.2.0**, and the launcher's current version is **v2.1.1**.
 
 - [General](#general)
-  - [How do I install/build the game?](#q-how-do-i-installbuild-the-game)
+  - [How do I install or build the game?](#q-how-do-i-install-or-build-the-game)
   - [How do I update the game?](#q-how-do-i-update-the-game)
   - [It's showing me a bunch of text on a black screen, some of it says "warning". Is that normal?](#q-its-showing-me-a-bunch-of-text-on-a-black-screen-some-of-it-says-warning-is-that-normal)
 - [Technical Issues & Troubleshooting](#technical-issues--troubleshooting)
@@ -42,21 +42,21 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 <br>
 
-## **Q:** How do I install/build the game?
+## **Q:** How do I install or build the game?
 
-**A:** Run the installer, and do what it says. Once it's done run the launcher, and do what that says as well. It's way easier than you might think!
+**A:** Simply run the installer and do what it says. Once the installation is complete, launch the game using the launcher and follow the instructions. It's a straightforward process that shouldn't take too long to complete.
 
 <br>
 
 ## **Q:** How do I update the game?
 
-**A:** You can safely install the latest version of the game on top of your existing installation. Your save file and existing settings will be fine.
+**A:** You can install the latest version of the game on top of your existing installation without worrying about losing your save files or settings. Simply follow the installation instructions and the game will update automatically.
 
 <br>
 
 ## **Q:** It's showing me a bunch of text on a black screen, some of it says "warning". Is that normal?
 
-**A:** Yeah, it's building the game. You just have to be patient and wait until it's done.
+**A:** Yes, this is normal. The game is currently being built, and it may take some time to complete. Just be patient and wait until it's done. Once the build is complete, the game should launch automatically.
 
 <br>
 
@@ -70,45 +70,45 @@ The game's current version is **v2.1.1**, and the launcher's current version is 
 
 ## **Q:** I can't build and I'm on Windows. I'm getting an error!
 
-**A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of certain antivirus software (like Avast) interfering with the building process, so disabling your antivirus temporarily could also help. If you're not comfortable with doing that, [give this question a look.](#q-is-your-game-safe)
+**A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of certain antivirus software (like Avast) interfering with the building process, so disabling your antivirus temporarily could also help. If you're not comfortable with doing that, you can give [this question](#q-is-your-game-safe) a look for more information.
 
-One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very straightforward process as well. You can also just build the game manually, following the instructions from the [Manual Building](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) page. These instructions assume that you have some basic knowledge about how this stuff works, however, and aren't written for complete beginners.
+One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very simple and straightforward process. You can also try building the game manually by following the instructions provided in the [Manual Building](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) page. However, these instructions assume some basic knowledge of how this stuff works and may not be suitable for complete beginners.
 
-If these don't help, you can ask for help on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. In such cases we won't be able to really help you much beyond what was already suggested here.
+If these options don't help, you can ask for assistance on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. In such cases, we may not be able to offer much beyond the suggestions already provided.
 
-If you do decide to join and ask for help though, **do not ask for help without following these steps first, do not DM the server staff members with questions directly, be descriptive about your issue beyond "I get an error", and most do not ask us for help about issues with sm64pcBuilder2 or building manually.**
+If you do decide to join and ask for help though, **do not ask for help without following these steps first, do not DM the server staff members with questions directly, be descriptive about your issue beyond "I get an error", and do not ask for help regarding issues with sm64pcBuilder2.**
 
 <br>
 
 ## **Q.** I can't build and I'm on Steam Deck!
 
-**A:** It turns out Steam Deck doesn't really come with all the build tools needed. Unfortunately, I don't really have one, so at the moment I don't have a solution for how to make it work. If you have another computer with Linux installed you can build the game there and move the files over, however.
+**A:** The building process on Steam Deck is a bit different from other Linux distributions, and unfortunately I don't have a Steam Deck myself to assist with that. There are some instructions provided in the [Manual Building page](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) that can help you, however.
 
 <br>
 
 ## **Q:** I could get to the main menu, but the game doesn't launch when I choose "Start Game".
 
-**A:** Try restarting your computer. If that makes no difference head to `GAME DIRECTORY/sm64plus/build/us_pc/` and try opening the executable there directly.
+**A:** First, try restarting your computer. If that doesn't work, navigate to the game's directory at `GAME DIRECTORY/sm64plus/build/us_pc/` and try to launch the executable directly. If you receive an error message indicating that the game does not support your PC, try rebuilding the game from the main menu using the "Update" option.
 
-If you get an error about the game not supporting your PC you can try rebuilding the game from the main menu, using the "Update" option. If that also doesn't work, you can try the solutions from the question above.
+If none of these solutions work, refer to the "I can't build" question above.
 
 <br>
 
 ## **Q:** My controller doesn't work in the game. What do I do?
 
-**A:** The game supports many different types of controllers, but it's impossible to have 100% compatibility with all of them. Here are a few things you can try:
+**A:** Although the game supports a variety of controllers, there may be compatibility issues with some, as it's impossible to have 100% compatibility with every single 3rd party controller ever made. Here are a few things you can try:
 
-- Make sure that you have the latest version of the game.
+- Ensure that you have the latest version of the game.
 - Add the game to your Steam library, which seems to make most controllers work.
-- Ask Google. If you have a controller that was not made to be used on PC (like a DualShock 2, Wii Remote, or a Wii U Gamepad) then there isn't much we can do.
+- Ask Google. Keep in mind that if you're using a controller that was not made to be used on PC (like a DualShock 2, Wii Remote, or a Wii U Gamepad) there may not be a solution available without any 3rd party adapters.
 
-Please keep in mind that 3rd party controller button names not matching their descriptions in the input config menu is normal. Just remap your buttons according to that.
+Please note that it's normal for third-party controller button names to differ from their descriptions in the input config menu. Simply remap your buttons accordingly.
 
 <br>
 
 ## **Q:** Some of the textures appear black and purple, how do I fix this?
 
-**A:** Try deleting the `%LOCALAPPDATA%\SM64Plus\gfx` folder.
+**A:** Delete the `%LOCALAPPDATA%\SM64Plus\gfx` folder.
 
 On non-Windows platforms, you can also try passing the path to the `gfx` directory as the first argument to the executable; by default, it's generated at `sm64plus/build/us_pc/gfx`.
 
@@ -116,13 +116,13 @@ On non-Windows platforms, you can also try passing the path to the `gfx` directo
 
 ## **Q:** How do I fix only Mario appearing completely black?
 
-**A:** Reset your settings from the presets page. You can find it within the launcher's settings menu as the leftmost page.
+**A:** Reset your settings to the default presets using the second leftmost page in the launcher's settings menu.
 
 <br>
 
 ## **Q:** The game is running too fast!
 
-**A:** You can try switching to the OpenGL graphics backend from the launcher. Alternatively, you can also try to limit the game's FPS using Nvidia's control panel or other 3rd party tools. Make sure that you limit `sm64.us.f3dex2e.exe`'s frame rate, and not `Super Mario 64 Plus.exe`'s.
+**A:** You can try switching to the OpenGL graphics backend from the launcher. Alternatively, you can also try to limit the game's FPS using Nvidia's control panel or other 3rd party tools. Make sure that you limit `sm64.us.exe`'s frame rate, and not `Super Mario 64 Plus.exe`'s.
 
 <br>
 
@@ -138,7 +138,7 @@ On non-Windows platforms, you can also try passing the path to the `gfx` directo
 
 **A:** Unfortunately, no. It's not possible to add support for ROM hacks without creating individual versions for every ROM hack out there.
 
-If you really need to play SM64 ROM hacks on the PC port, check [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this).
+If you really want to play SM64 ROM hacks on the PC port, check out [this question](#q-what-is-the-best-version-of-the-pc-port-is-it-this) for an alternative.
 
 <br>
 
@@ -206,11 +206,11 @@ These fan projects are things I make during my free time, and they do take a lot
 
 ## **Q:** What is the best version of the PC port? Is it this?
 
-**A:** Not exactly. There are multiple forks (different versions made by different people) of the original PC port of Super Mario 64, and they all make different changes to the base game with different goals in mind.
+**A:** Not exactly. There are multiple forks (different versions made by different people) of the original PC port of Super Mario 64, each with their own goals and changes to the base game.
 
-The main goal of SM64Plus is to have an easy way to play the game with many modern QoL improvements while keeping things relatively faithful to the original N64 version. One of my other goals was doing all that all the while giving the player full control over what those improvements are, which is not something you can find in other forks. If you want you can even make the game look and behave even closer to the original N64 version than any of the other forks ever did.
+The main goal of SM64Plus is to give people an easy way to play the game with modern quality of life improvements, while staying true to the original N64 version. One of its unique features is that it allows players full control over these improvements, enabling them to customize the game's look and behavior.
 
-Because of this, however, SM64Plus is rather lacking in a few areas. As mentioned in other answers the mod support is rather limited, there are very few graphical enhancements, and there's no extra content beyond some extra game modes that are only thrown in as bonuses. In addition, I went for a more "quantity over scope (but not quality)" approach here so there's a limit of how complex a setting can be, which prevents me from adding every possible QoL update into this fork.
+Because of this, however, SM64Plus is rather lacking in a few areas. As mentioned in other answers, the mod support is rather limited, there are very few graphical enhancements, and there's no extra content beyond some extra game modes. The approach taken with SM64Plus prioritizes "quantity" over "scope" (not quality!!), which means that there is a limit to the complexity of individual settings and the number of quality of life updates that can be included.
 
 Thankfully though, there are quite a few other forks of the original SM64 PC port out there, with different goals compared to SM64Plus.
 
@@ -251,13 +251,13 @@ To access them you have to hold down the backspace key (or the select button of 
 
 ## **Q:** Is there Linux or Mac support?
 
-**A:** The game can be manually compiled for Linux and Mac, and a Linux version of the launcher is currently planned. The Mac support, however, is still currently in need of additional testing and lacks a build guide.
+**A:** The game can be manually compiled for Linux and Mac, and a Linux version of the launcher can be found. The Mac support, however, is still currently in need of additional testing and lacks a build guide.
 
 <br>
 
 ## **Q:** Can I play the game on a console via homebrew?
 
-**A:** Not yet.
+**A:** Not yet. A 3DS port is something I'd want to attempt, but it's very low priority at the moment.
 
 <br>
 
