@@ -108,21 +108,33 @@ Please note that it's normal for third-party controller button names to differ f
 
 ## **Q:** Some of the textures appear black and purple, how do I fix this?
 
-**A:** Delete the `%LOCALAPPDATA%\SM64Plus\gfx` folder.
+**A:** On Windows, delete the `%LOCALAPPDATA%\SM64Plus\gfx` folder. This will force the game to reload the original texture files from when you initially compiled the game. Once you've deleted the folder, restart the launcher, and the textures should load correctly.
 
-On non-Windows platforms, you can also try passing the path to the `gfx` directory as the first argument to the executable; by default, it's generated at `sm64plus/build/us_pc/gfx`.
+As for non-Windows platforms, there is a known bug that can prevent textures from loading properly. Recompiling the game again from scratch might help resolve the problem, although it's not guaranteed. Alternatively, you can try specifying the path to the gfx directory as the first argument when running the game's executable. By default, the gfx directory is located at `sm64plus/build/us_pc/gfx`.
 
 <br>
 
 ## **Q:** How do I fix only Mario appearing completely black?
 
-**A:** Reset your settings to the default presets using the second leftmost page in the launcher's settings menu.
+**A:** Follow these steps:
+1. Open the launcher and the settings menu.
+2. Get to the "Presets" page. It's the second leftmost one.
+3. Pick a preset ("Recommended" is the recommended one, obviously)
+4. You're good to go!
+
+This should also fix a bug preventing the 100 coin stars from spawning.
 
 <br>
 
 ## **Q:** The game is running too fast!
 
-**A:** You can try switching to the OpenGL graphics backend from the launcher. Alternatively, you can also try to limit the game's FPS using Nvidia's control panel or other 3rd party tools. Make sure that you limit `sm64.us.exe`'s frame rate, and not `Super Mario 64 Plus.exe`'s.
+**A:** Follow these steps:
+1. Open the launcher and the settings menu.
+2. Scroll down in the "Display" page.
+3. Change the graphics backend option to "OpenGL".
+4. Mamma mia!
+
+Alternatively, you can also try to limit the game's FPS using Nvidia's control panel or other 3rd party tools. Make sure that you limit `sm64.us.exe`'s frame rate, and not `Super Mario 64 Plus.exe`'s.
 
 <br>
 
@@ -263,11 +275,11 @@ To access them you have to hold down the backspace key (or the select button of 
 
 ## **Q:** Is your game safe?
 
-**A:** As long as you've downloaded the launcher from MFGG, yeah absolutely!
+**A:** I'd say so! As long as you downloaded the launcher from MFGG, you're good to go!
 
-If your antivirus is giving you any warnings, it's most likely false. You especially shouldn't trust Chrome as it tends to mark things as suspicious often for little to no reason.
+If your antivirus software raises any warnings, it is highly likely to be a false positive. Chrome, in particular, has a tendency to flag things as suspicious, often for little to no reason.
 
-That being said, nobody is forcing you to play this game, so if you don't trust it then you don't have to play it.
+That being said, nobody is forcing you to play the game. If you don't trust it, then you don't have to. There are other ways to play SM64, you know.
 
 <br>
 
