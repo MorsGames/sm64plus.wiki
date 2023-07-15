@@ -8,7 +8,8 @@ The game's current version is **v2.2.0**, and the launcher's current version is 
   - [It's showing me a bunch of text on a black screen, some of it says "warning". Is that normal?](#q-its-showing-me-a-bunch-of-text-on-a-black-screen-some-of-it-says-warning-is-that-normal)
 - [Technical Issues & Troubleshooting](#technical-issues--troubleshooting)
   - [I can't build and I'm on Windows. I'm getting an error!](#q-i-cant-build-and-im-on-windows-im-getting-an-error)
-  - [I can't build and I'm on Steam Deck!](#q-i-cant-build-and-im-on-steam-deck)
+  - [I can't build and I'm on Linux!](#q-i-cant-build-and-im-on-linux)
+  - [I can't build and I'm on Steam Deck / Mac!](#q-i-cant-build-and-im-on-steam-deck-mac)
   - [I could get to the main menu, but the game doesn't launch when I choose "Start Game".](#q-i-could-get-to-the-main-menu-but-the-game-doesnt-launch-when-i-choose-start-game)
   - [My controller doesn't work in the game. What do I do?](#q-my-controller-doesnt-work-in-the-game-what-do-i-do)
   - [Some of the textures appear black and purple, how do I fix this?](#q-some-of-the-textures-appear-black-and-purple-how-do-i-fix-this)
@@ -27,7 +28,6 @@ The game's current version is **v2.2.0**, and the launcher's current version is 
   - [How do I access the hidden settings?](#q-how-do-i-access-the-hidden-settings)
   - [Can I have the logo of the game?](#q-can-i-have-the-logo-of-the-game)
   - [Where can I listen to the launcher music?](#q-where-can-i-listen-to-the-launcher-music)
-  - [Is there Linux or Mac support?](#q-is-there-linux-or-mac-support)
   - [Can I play the game on a console via homebrew?](#q-can-i-play-the-game-on-a-console-via-homebrew)
   - [Is your game safe?](#q-is-your-game-safe)
   - [Will Nintendo take this game down?](#q-will-nintendo-take-this-game-down)
@@ -72,7 +72,7 @@ The game's current version is **v2.2.0**, and the launcher's current version is 
 
 **A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of certain antivirus software (like Avast) interfering with the building process, so disabling your antivirus temporarily could also help. If you're not comfortable with doing that, you can give [this question](#q-is-your-game-safe) a look for more information.
 
-One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very simple and straightforward process. You can also try building the game manually by following the instructions provided in the [Manual Building](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) page. However, these instructions assume some basic knowledge of how this stuff works and may not be suitable for complete beginners.
+One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very simple and straightforward process. You can also try building the game manually by following the instructions provided in the [mnual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide). However, these instructions assume some basic knowledge of how this stuff works and may not be suitable for complete beginners.
 
 If these options don't help, you can ask for assistance on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. In such cases, we may not be able to offer much beyond the suggestions already provided.
 
@@ -80,9 +80,15 @@ If you do decide to join and ask for help though, **do not ask for help without 
 
 <br>
 
-## **Q.** I can't build and I'm on Steam Deck!
+## **Q.** I can't build and I'm on Linux!
 
-**A:** The building process on Steam Deck is a bit different from other Linux distributions, and unfortunately I don't have a Steam Deck myself to assist with that. There are some instructions provided in the [Manual Building page](https://github.com/MorsGames/sm64plus/wiki/Manual-Building) that can help you, however.
+**A:** The game is fully tested on Debian and Arch based distributions, and if you follow the [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) exactly you shouldn't have any problems with building itself. I cannot offer any specific help for other distributions.
+
+<br>
+
+## **Q.** I can't build and I'm on Steam Deck / Mac!
+
+**A:** I don't own a Mac or a Steam Deck so I cannot offer any specific assistance with them also. There are some instructions provided in the [mnual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) that can help you, however.
 
 <br>
 
@@ -258,12 +264,6 @@ To access them you have to hold down the backspace key (or the select button of 
 ## **Q:** Where can I listen to the launcher music?
 
 **A:** [It's available on SoundCloud.](https://soundcloud.com/catonator-1/menu-theme-super-mario-64-plus) I held [Catonator](https://www.catonator.net/) hostage and forced him to compose this for me. I keep him in my basement and only feed him whenever he composes a new song for me. So far he seems to be still alive.
-
-<br>
-
-## **Q:** Is there Linux or Mac support?
-
-**A:** The game can be manually compiled for Linux and Mac, and a Linux version of the launcher can be found. The Mac support, however, is still currently in need of additional testing and lacks a build guide.
 
 <br>
 
