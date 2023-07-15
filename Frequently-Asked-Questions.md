@@ -9,7 +9,7 @@ The game's current version is **v2.2.0**, and the launcher's current version is 
 - [Technical Issues & Troubleshooting](#technical-issues--troubleshooting)
   - [I can't build and I'm on Windows. I'm getting an error!](#q-i-cant-build-and-im-on-windows-im-getting-an-error)
   - [I can't build and I'm on Linux!](#q-i-cant-build-and-im-on-linux)
-  - [I can't build and I'm on Steam Deck / Mac!](#q-i-cant-build-and-im-on-steam-deck-mac)
+  - [I can't build and I'm on Steam Deck / Mac!](#q-i-cant-build-and-im-on-steam-deck--mac)
   - [I could get to the main menu, but the game doesn't launch when I choose "Start Game".](#q-i-could-get-to-the-main-menu-but-the-game-doesnt-launch-when-i-choose-start-game)
   - [My controller doesn't work in the game. What do I do?](#q-my-controller-doesnt-work-in-the-game-what-do-i-do)
   - [Some of the textures appear black and purple, how do I fix this?](#q-some-of-the-textures-appear-black-and-purple-how-do-i-fix-this)
