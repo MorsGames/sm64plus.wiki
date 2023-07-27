@@ -72,7 +72,7 @@ The game's current version is **v2.2.0**, and the launcher's current version is 
 
 **A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of certain antivirus software (like Avast) interfering with the building process, so disabling your antivirus temporarily could also help. If you're not comfortable with doing that, you can give [this question](#q-is-your-game-safe) a look for more information.
 
-One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very simple and straightforward process. You can also try building the game manually by following the instructions provided in the [mnual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide). However, these instructions assume some basic knowledge of how this stuff works and may not be suitable for complete beginners.
+One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very simple and straightforward process. You can also try building the game manually by following the instructions provided in the [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide). However, these instructions assume some basic knowledge of how this stuff works and may not be suitable for complete beginners.
 
 If these options don't help, you can ask for assistance on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. In such cases, we may not be able to offer much beyond the suggestions already provided.
 
@@ -82,13 +82,15 @@ If you do decide to join and ask for help though, **do not ask for help without 
 
 ## **Q.** I can't build and I'm on Linux!
 
-**A:** The game is fully tested on Debian and Arch based distributions, and if you follow the [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) exactly you shouldn't have any problems with building itself. I cannot offer any specific help for other distributions.
+**A:** The game is fully tested on Debian and Arch based distributions. If you follow the [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) exactly, ou should be able to build the game without any problems. Unfortunately, I cannot offer any specific help for other distributions.
 
 <br>
 
 ## **Q.** I can't build and I'm on Steam Deck / Mac!
 
-**A:** I don't own a Mac or a Steam Deck so I cannot offer any specific assistance with them also. There are some instructions provided in the [mnual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) that can help you, however.
+**A:** I don't personally own a Mac or a Steam Deck, so I cannot offer any specific assistance with them personally. The [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) includes some instructions that might help you, however. 
+
+Please note that even when successfully built the Mac build might contain issues not present on other platforms. Please report those!
 
 <br>
 
