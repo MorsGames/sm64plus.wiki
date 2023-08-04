@@ -82,17 +82,19 @@ If you do decide to join and ask for help though, **do not ask for help without 
 
 ## **Q.** I can't build and I'm on Linux!
 
-**A:** The game is fully tested on Debian and Arch based distributions. If you follow the [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) exactly, ou should be able to build the game without any problems. Unfortunately, I cannot offer any specific help for other distributions.
+**A:** The game is fully tested on Debian and Arch based distributions. If you follow the [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) exactly, you should be able to build the game without any problems.
+
+Unfortunately, I cannot offer any help with other distributions.
 
 <br>
 
 ## **Q.** I can't build and I'm on Steam Deck / Mac!
 
-**A:** I don't personally own a Mac or a Steam Deck, so I cannot offer any specific assistance with them personally. The [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) includes some instructions that might help you, but outside that **you will be on your own**. You've been warned!
+**A:** I don't personally own a Mac or a Steam Deck, so I cannot offer any specific assistance with them. The [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide) includes some instructions that might help you, but outside that **you will be on your own**. You've been warned!
 
 Please note that even when successfully built the Mac build might contain issues not present on other platforms. Please report those!
 
-The Steam Deck build might also contain some issues with textures. Please don't report those! I'm aware of it, I'm just not able to fix it since I cannot replicate the issue without a console.
+The Steam Deck build might also contain some issues with textures. Please don't report those! I'm aware of it, I'm just not able to fix it since I cannot replicate the issue without the console.
 
 <br>
 
