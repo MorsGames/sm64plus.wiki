@@ -194,11 +194,13 @@ Once again maybe give [this question](#q-what-is-the-best-version-of-the-pc-port
 
 ## **Q:** Can you add \*insert feature here\*?
 
-**A:** At this point in time I consider SM64Plus complete. I will still keep updating it with minor changes and additions, but new bigger features are out of question, and I do not take feature requests for those anymore.
+**A:** At this point, SM64Plus is considered feature complete, so the answer is probably a no.
 
-I also try to limit myself and only use the assets that are provided by the ROM itself, like the models, textures, etc.. There are also certain things that I cannot change without making those changes permanent and not toggleable, like the level design.
+That being said, I still continue to update the game with minor changes, additions, and bug fixes. It's only significant new features that are no longer being considered, and for those I do not accept any requests.
 
-If you have requests for smaller changes, feel free to request them by heading to our [Discord Server](http://discord.mors-games.com/). No guarantees on if they will ever get implemented though.
+If you have suggestions involving smaller scale changes (such as bug fixes), you're welcome to share them on our [Discord Server](http://discord.mors-games.com/). No guarantees on if they will ever get implemented though.
+
+Please also note that with this project I'm limiting myself to the assets provided by the original ROM, such as the models and textures. There are also certain things that I cannot change without making those changes permanent and non-toggleable, such as the level design. So even if I was accepting feature requests, many of the common requests such as "new levels" and "new playable characters" would've been waaaaay outside the scope I set.
 
 <br>
 
