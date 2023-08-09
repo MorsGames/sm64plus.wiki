@@ -5,25 +5,27 @@
 
 ### Changes:
 - Added a fix for [Big Goombas getting marked as dead after getting punched](https://twitter.com/MarioBrothBlog/status/1651978702408876032) to the "Fix Various Bugs" setting.
-- Made long jumping with the "Improved Controls" setting enabled behave exactly the same as long jumping without that setting enabled, so that performing BLJs is now much easier just like before.
+- Made long jumping with the "Improved Controls" setting enabled behave exactly the same as long jumping without that setting enabled, so now performing BLJs is much easier, just like how it was before without that setting enabled.
 
 ### Fixes:
 - Fixed King Bob-omb's eyes being rendered incorrectly.
-- [Fixed compilation and audio issues on macOS](https://github.com/MorsGames/sm64plus/pull/83) thanks to [sofakng](https://github.com/sofakng).
 - Fixed the modified credits text. (Hopefully!)
+- [Fixed compilation and audio issues on macOS](https://github.com/MorsGames/sm64plus/pull/83) thanks to [sofakng](https://github.com/sofakng).
 
 # v3.1.0 (10/03/2023):
 
 ### Additions:
 - Added the "Invisible Mode" setting, which makes Mario completely invisible.
-- Added the "Rock Paper Scissors" setting to the "For Fun" category, which changes Mario's victory animation.
+- Added the "Rock Paper Scissors" setting to the "For Fun" category, which gives Mario a random victory pose just like Super Mario Odyssey.
   
 ### Fixes:
 - "Skip Cutscenes" setting no longer leaves a messed-up model of Lakitu in front of the castle.
 - Fixed donut platforms ignoring the "Draw Distance" setting.
 - Fixed the "Draw Distance" setting sometimes getting set to "1x" by default instead of "Disabled".
-- Fixed a typo in the newly added secret dialog box.
 - Fixed a minor issue with the "Always Stay in Course" setting.
+- Fixed the "Debug Object Spawner" cheat so it works now.
+- Fixed a typo in the newly added secret dialog box.
+- Fixed inconsistent default rumble strength. (The setting itself somehow still doesn't work fully.)
 
 # v3.0.1 (18/11/2022):
 
