@@ -2,6 +2,8 @@ Before trying any of these suggestions for the commonly faced issues, please mak
 
 The game's current version is **v2.2.0**, and the launcher's current version is **v2.1.1**.
 
+Also keep in mind that we don't offer support for the game on the Discord server anymore, but this FAQ should still cover 90% of the potential questions anyone might have.
+
 - [General](#general)
   - [How do I install or build the game?](#q-how-do-i-install-or-build-the-game)
   - [How do I update the game?](#q-how-do-i-update-the-game)
@@ -73,10 +75,6 @@ The game's current version is **v2.2.0**, and the launcher's current version is 
 **A:** It seems like reinstalling both [MSYS2](https://www.msys2.org/) and/or the game itself fixes the issues for most people. There are also reports of certain antivirus software (like Avast) interfering with the building process, so disabling your antivirus temporarily could also help. If you're not comfortable with doing that, you can give [this question](#q-is-your-game-safe) a look for more information.
 
 One other alternative is to use [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/) instead to build the game, which is a very simple and straightforward process. You can also try building the game manually by following the instructions provided in the [manual building guide](https://github.com/MorsGames/sm64plus/wiki/Manual-Building-Guide). However, these instructions assume some basic knowledge of how this stuff works and may not be suitable for complete beginners.
-
-If these options don't help, you can ask for assistance on our [Discord server](http://discord.mors-games.com/). That being said, most of the time building issues are caused by MSYS2 and not the port itself. In such cases, we may not be able to offer much beyond the suggestions already provided.
-
-If you do decide to join and ask for help though, **do not ask for help without following these steps first, do not DM the server staff members with questions directly, be descriptive about your issue beyond "I get an error", and do not ask for help regarding issues with sm64pcBuilder2.**
 
 <br>
 
