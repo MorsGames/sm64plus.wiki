@@ -1,4 +1,4 @@
-# 🟨v3.1.2 (08/01/2025):
+# 🟨v3.1.2 (09/01/2025):
 
 ### Changes:
 - You no longer lose health underwater with "No Healing Mode" enabled.
