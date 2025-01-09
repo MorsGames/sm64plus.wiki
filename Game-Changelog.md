@@ -1,6 +1,20 @@
-# v3.1.1 (09/08/2023):
+# 🟨v3.1.2 (08/01/2025):
 
-### Additions:
+### Changes:
+- You no longer lose health underwater with "No Healing Mode" enabled.
+
+### Fixes:
+- [Fixed building issues with newer versions of GCC and MSYS2](https://github.com/MorsGames/sm64plus/pull/101) thanks to [Phytolizer](https://github.com/Phytolizer).
+- Restored the rumble feature on controllers, which was previously completely broken, believe or not.
+- Fixed Z-fighting issues with shadows and the water.
+- Fixed a bug where leaving the level after collecting a star would restart the level if "Auto Switch to the Next Mission" was enabled.
+- Made the window remember its size after toggling fullscreen in the OpenGL mode.
+- [Fixed texture loading issues on Linux](https://github.com/MorsGames/sm64plus/pull/104) thanks to [eohannes](https://github.com/eohannes).
+
+
+# 🟨v3.1.1 (09/08/2023):
+
+### New Settings:
 - Added the "Easy Bowser Throws" cheat.
 
 ### Changes:
@@ -12,9 +26,12 @@
 - Fixed the modified credits text. (Hopefully!)
 - [Fixed compilation and audio issues on macOS](https://github.com/MorsGames/sm64plus/pull/83) thanks to [sofakng](https://github.com/sofakng).
 
-# v3.1.0 (10/03/2023):
 
-### Additions:
+# 🟩v3.1.0 (10/03/2023):
+
+> This update was supposed to include more, but unfortunately I didn't have the time to make it as beefy as I hoped.
+
+### New Settings:
 - Added the "Invisible Mode" setting, which makes Mario completely invisible.
 - Added the "Rock Paper Scissors" setting to the "For Fun" category, which gives Mario a random victory pose just like Super Mario Odyssey.
   
@@ -27,14 +44,18 @@
 - Fixed a typo in the newly added secret dialog box.
 - Fixed inconsistent default rumble strength. (The setting itself somehow still doesn't work fully.)
 
-# v3.0.1 (18/11/2022):
+
+# 🟥v3.0.0.1 (18/11/2022):
+
+> This one used to be called `v3.0.1`, but it really doesn't fit the proper version scheme.
 
 ### Fixes:
 - Fixed a debug setting always being enabled.
 
-# v3.0.0 (18/11/2022):
 
-### Additions:
+# 🟦v3.0.0 (18/11/2022):
+
+### New Settings:
 - Added the controller rumble feature from the Shindou version of the game. Strength of it can be adjusted from the "Input Mapping" page.
 - Added 11 new preset color palettes for Mario, and added more customization settings for custom Mario colors. Now you can change the color of his hat, shirt, overalls, shoes, hair, and gloves all separately.
 - Added a setting to disable the "M" logo on Mario's cap, as it cannot be recolored by the color settings.
@@ -78,9 +99,13 @@
 - Fixed inconsistencies with some internal setting names.
 - Fixed many other minor issues.
 
-# v2.1.1 (25/01/2022):
-### Additions:
+
+# 🟨v2.1.1 (25/01/2022):
+
+### New Settings:
 - Added a new extra move, rolling from Super Mario Odyssey!
+
+### Other Additions:
 - [Added partial support for MacOS](https://github.com/MorsGames/sm64plus/pull/51) thanks to [IlFalco1992](https://github.com/IlFalco1992). Please note that at the moment there are no guides for manually building the game for macOS, and the support for macOS won't be officially maintained after the release of this version. If the support breaks at some point you're free to make your own PR to help fix the issue.
 
 ### Changes:
@@ -91,8 +116,10 @@
 - Fixed the encore mode color changes not working with custom textures disabled. This reverts the behavior of the encore mode back to how it worked in earlier versions of the game if custom textures are disabled.
 - Fixed a minor visual issue with the "Invert Horizontal Camera Controls" and "Invert Vertical Camera Controls" settings in the launcher.
 
-# v2.1.0 (30/11/2021):
-### Additions:
+
+# 🟩v2.1.0 (30/11/2021):
+
+### New Settings:
 - Added Kaze's "BLJ Everywhere" cheat upon popular request.
 - Added the "Use Beta-like Camera" setting to the "Restorations" category.
 
@@ -113,22 +140,30 @@
 - Fixed the unused pyramid cutscene breaking when triggered while riding a shell.
 - Fixed some setting name inconsistencies.
 
-# v2.0.1 (21/08/2021):
+
+# 🟥v2.0.0.1 (21/08/2021):
+
+> This one used to be called `v2.0.1`, but it really doesn't fit the proper version scheme.
+
 ### Fixes:
 - Fixed an issue where building would fail if the path contained the game had a space in it.
 - Fixed "Overall Volume" setting not changing the volume of certain sounds.
 - Fixed weird sound volume issues from happening when the "Overall Volume" setting is set to a low number.
 
-# v2.0.0 (21/08/2021):
-### Additions:
+
+# 🟦v2.0.0 (21/08/2021):
+
+### New Settings:
 A TON of new settings and features were added in this update. All of them won't be listed here, but some of the more notable ones are:
-- Added OpenGL as a new graphics backend.
 - Added an "Overall Volume" setting.
 - Added a "Custom Camera" system that can be fully customized.
 - Added color settings that will let you change Mario's colors.
 - Added a bunch of cheats, some new, some moved from old debug settings.
-- Added an extra option for the "Green Demon Mode" that makes it extra challenging!
+
+### Other Additions:
+- Added OpenGL as a new graphics backend.
 - Added a ton of missing features from the Windows version to the Linux version, making it almost on par with the exception of the launcher and Direct3D backends.
+- Added an extra option for the "Green Demon Mode" that makes it extra challenging!
 
 ### Changes:
 - Switched to SDL2 for input and audio handling (as well as windowing under OpenGL). What this means is that more controllers are now natively supported.
@@ -137,50 +172,64 @@ A TON of new settings and features were added in this update. All of them won't 
 - Made the "Backward Speed Cap" setting a part of "Improved Controls".
 - Split "Improved Controls" into "Improved Controls" and "Improved Swimming".
 - Removed "XL Mode".
-- Removed the CCM easter egg.
+- Removed the "Restore Mother Penguin's Sad Eyes" easter egg.
 - Fixed various minor bugs and oversights.
 - Renamed, relocated, and tweaked a bunch of other settings.
 
-# v1.1.3.3 (07/06/2021):
+
+# 🟨v1.1.4 (07/06/2021):
+
+> This one used to be called `v1.1.3.3`, but it really doesn't fit the proper version scheme.
+
 ### Fixes:
 - Fixed the underwater shells disappearing after getting grabbed.
 - Made the ground pound behavior the same as the base game when "Improved Controls" is disabled.
 - Fixed a potential bug involving collecting a star after dying.
 
-# v1.1.3.2 (01/05/2021):
-### Fixes:
-- [Fixed the use of non-portable printf, which caused the textures not to load under certain Linux distros.](https://github.com/MorsGames/sm64plus/pull/24)
-- [Allowed passing the gfx directory as a command line argument on Linux.](https://github.com/MorsGames/sm64plus/pull/25)
-- [Fixed the game not properly exiting on Linux.](https://github.com/sm64-port/sm64-port/pull/35)
 
-# v1.1.3.1 (23/04/2021):
+# 🟥v1.1.3.2 (01/05/2021):
+
+### Fixes:
+- [Fixed the use of non-portable printf, which caused the textures not to load under certain Linux distros](https://github.com/MorsGames/sm64plus/pull/24), thanks to [ioncorimenia](https://github.com/ioncorimania).
+- [Allowed passing the gfx directory as a command line argument on Linux](https://github.com/MorsGames/sm64plus/pull/25), thanks to [coolreader18](https://github.com/coolreader18).
+- [Fixed the game not properly exiting on Linux.](https://github.com/sm64-port/sm64-port/pull/35), thanks to [baosen](https://github.com/baosen).
+
+
+# 🟥v1.1.3.1 (23/04/2021):
+
 ### Fixes:
 - Fixed the broken encore palette for Wet Dry World.
 
-# v1.1.3 (23/04/2021):
-### Additions:
+
+# 🟨v1.1.3 (23/04/2021):
+
+### New Settings:
 - Added a "Default Monitor" setting for Windows.
 - Added "No Healing Mode", which makes it so that the only way to heal Mario is to collect a Power Star.
-- Added "XL Mode" as a hidden setting, which replaces coins with potato chips.
 
 ### Changes:
-- Made it so that "Restore Mother Penguin's Sad Eyes" enables something else too. :)
-- Added an extra option for the "Moon Jump" setting that fixes the glitches caused by it.
+- Added an extra option for the "Moon Jump" setting that fixes the glitches present in the original version of the code.
 - Increased the amount of damage taken from cold water in Hard Mode.
 
 ### Fixes:
 - Fixed broken explosion graphics.
 - Fixed the star inside the cage in Dire Dire Docks causing you to get stuck when you have "Stay in Level" on.
-- Made it so that the default graphics backend is always D3D11.
+- Made it so that the default graphics backend is always D3D11 on Windows.
 - Fixed issues regarding Linux support, so the game finally compiles under Linux.
 
-# v1.1.2.1 (14/04/2021):
+### Other:
+- This update also introduces the hidden "XL Mode" setting, as well as a hidden feature in the "Restore Mother Penguin's Sad Eyes" setting. Both are easter eggs that were removed in the next major release.
+
+# 🟥v1.1.2.1 (14/04/2021):
+
 ### Fixes:
 - Removed the mysterious 121st and 122nd stars.
 - Fixed some issues regarding file select text.
 
-# v1.1.2 (14/04/2021):
-### Additions:
+
+# 🟨v1.1.2 (14/04/2021):
+
+### New Settings:
 - Added "Moon Jump" as a debug setting.
 
 ### Changes:
@@ -190,8 +239,10 @@ A TON of new settings and features were added in this update. All of them won't 
 ### Fixes:
 - Fixed an error on Linux builds (hopefully).
 
-# v1.1.1 (13/04/2021):
-### Additions:
+
+# 🟨v1.1.1 (13/04/2021):
+
+### Other Additions:
 - Added an error message to the game if the "gfx" folder can't be found.
 
 ### Changes:
@@ -201,15 +252,19 @@ A TON of new settings and features were added in this update. All of them won't 
 ### Fixes:
 - Fixed minor texture errors.
 
-# v1.1.0 (13/04/2021):
-### Additions:
-- Added experimental support for texture packs. Read the FAQ to learn how to use them.
+
+# 🟩v1.1.0 (13/04/2021):
+
+### New Settings:
 - Added the "Graphics Backend" setting, which makes it possible to switch between Direct3D11 and Direct3D12 without rebuilding.
 - Added the "Improved Hanging" setting, which makes movement when hanging on ceilings faster, and removes the requirement of holding A.
 - Added the "Restore Mother Penguin's Sad Eyes" setting, which restores the unused, sad-looking eye texture for the mother penguin.
 - Added the "Casual Mode" setting, which makes Mario not lose any health when underwater, and reduces all damage taken by half.
 - Added the "Paper Mode" setting, which makes Mario thin like paper.
 - Added the "Wireframe Mode" setting. Guess what this one does.
+
+### Other Additions:
+- Added experimental support for texture packs. Read the FAQ to learn how to use them.
 - Added a bunch of mouse-related settings. You can now control the camera and navigate some of the menus using your mouse.
 - Added a key that makes Mario walk slower. This is to compensate for the lack of analog controls with a keyboard.
 
@@ -227,7 +282,7 @@ A TON of new settings and features were added in this update. All of them won't 
 - Made it so that when getting a star in a sub-area with the "Stay in Level After Getting a Star" setting is on, you're now asked if you want to keep playing or not.
 - In addition to the above, the lonely mushroom in TTM doesn't kick you out or cause a forced restart anymore.
 - Made the game window be centered on the main display at the game start.
-- [Added basic Linux support.](https://github.com/MorsGames/sm64plus/pull/4) Still needs further testing.
+- [Added basic Linux support](https://github.com/MorsGames/sm64plus/pull/4) thanks to [Essem](https://github.com/TheEssem). Still needs further testing.
 
 ### Fixes:
 - Fixed the broken audio volume settings.
@@ -236,11 +291,15 @@ A TON of new settings and features were added in this update. All of them won't 
 - Reverted the level select level order back to the original and fixed a crash caused by missing characters.
 - Fixed various other issues.
 
-# v1.0.1 (06/04/2021):
+
+# 🟨v1.0.1 (06/04/2021):
+
 ### Fixes:
 - Fixed certain enemies (like Pokeys and Goomba triplets) not spawning when the draw distance is disabled.
 - Fixed King Whomp's collisions not unloading after his defeat.
-- Did other minor fixes.
+- Fixed other minor issues.
 
-# v1.0.0 (05/04/2021)
-- Initial release.
+
+# 🟦v1.0.0 (05/04/2021)
+
+Initial release!
