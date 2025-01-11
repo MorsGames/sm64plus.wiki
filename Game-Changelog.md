@@ -1,3 +1,9 @@
+# 🟥v3.1.2.1 (12/01/2022):
+
+### Fixes:
+- Fixed the [broken sphere map for the Bob-Omb Battlefield water bomb](https://x.com/GreatLange/status/1877790982357303677).
+
+
 # 🟨v3.1.2 (09/01/2025):
 
 ### Changes:
