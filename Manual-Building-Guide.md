@@ -21,7 +21,7 @@ You can skip the first 2 steps on subsequent builds.
 1. Open the terminal and install the required packages depending on your Linux distro and package manager:
     * **On Debian/Ubuntu based distros:** Run the `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev` command.
     * **On Arch based distros like Manjaro:** Run the `sudo pacman -S base-devel python sdl2 glew` command.
-    * **On Fedora based distros:** Run the `sudo dnf install make gcc python3 glew-devel SDL2-devel` command.
+    * **On Fedora based distros:** Run the `sudo dnf install make gcc python3 glew-devel SDL2-devel libusb1-devel libXrandr-devel` command.
 2. Run the `cd` command, followed by the path of the folder where you want to install the game, in quotation marks. For example: `cd "~/Super Mario 64 Plus"`.
     * If you want to use the launcher, use the same folder the launcher is in.
 3. Clone the repository with `git clone https://github.com/MorsGames/sm64plus.git`, then enter it with `cd sm64plus`.
