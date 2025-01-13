@@ -1,7 +1,7 @@
 # 🟥v3.1.2.1 (12/01/2022):
 
 ### Fixes:
-- Fixed the [broken sphere map for the Bob-Omb Battlefield water bomb](https://x.com/GreatLange/status/1877790982357303677).
+- Fixed various sphere maps (reflections) that were incorrectly oriented, such as Metal Mario's and the ones for [Bob-Omb Battlefield water bombs].
 
 
 # 🟨v3.1.2 (09/01/2025):
