@@ -1,7 +1,7 @@
-# 🟥v3.1.2.1 (12/01/2022):
+# 🟥v3.1.2.1 (12/01/2025):
 
 ### Fixes:
-- Fixed various sphere maps (reflections) that were incorrectly oriented, such as Metal Mario's and the ones for [Bob-Omb Battlefield water bombs].
+- Fixed various sphere maps (reflections) that were incorrectly oriented, such as Metal Mario's and the ones for [Bob-Omb Battlefield water bombs](https://twitter.com/MorsGames/status/1878198118262469113).
 
 
 # 🟨v3.1.2 (09/01/2025):
@@ -11,7 +11,7 @@
 
 ### Fixes:
 - [Fixed building issues with newer versions of GCC and MSYS2](https://github.com/MorsGames/sm64plus/pull/101) thanks to [Phytolizer](https://github.com/Phytolizer).
-- Restored the rumble feature on controllers, which was previously completely broken, believe or not.
+- Restored the rumble feature on controllers, which was previously completely broken, believe it or not.
 - Fixed Z-fighting issues with shadows and the water.
 - Fixed a bug where leaving the level after collecting a star would restart the level if "Auto Switch to the Next Mission" was enabled.
 - Made the window remember its size after toggling fullscreen in the OpenGL mode.
@@ -25,7 +25,7 @@
 
 ### Changes:
 - Added a fix for [Big Goombas getting marked as dead after getting punched](https://twitter.com/MarioBrothBlog/status/1651978702408876032) to the "Fix Various Bugs" setting.
-- Made long jumping with the "Improved Controls" setting enabled behave exactly the same as long jumping without that setting enabled, so now performing BLJs is much easier, just like how it was before without that setting enabled.
+- Made long jumping with the "Improved Controls" setting enabled behave exactly the same as long jumping without that setting enabled, so now performing BLJs is much easier, just like how it would be without that setting enabled.
 
 ### Fixes:
 - Fixed King Bob-omb's eyes being rendered incorrectly.
@@ -34,8 +34,6 @@
 
 
 # 🟩v3.1.0 (10/03/2023):
-
-> This update was supposed to include more, but unfortunately I didn't have the time to make it as beefy as I hoped.
 
 ### New Settings:
 - Added the "Invisible Mode" setting, which makes Mario completely invisible.
@@ -53,7 +51,7 @@
 
 # 🟥v3.0.0.1 (18/11/2022):
 
-> This one used to be called `v3.0.1`, but it really doesn't fit the proper version scheme.
+> This one used to be called `v3.0.1`, but that really doesn't fit the currently established versioning scheme.
 
 ### Fixes:
 - Fixed a debug setting always being enabled.
@@ -106,10 +104,12 @@
 - Fixed many other minor issues.
 
 
-# 🟨v2.1.1 (25/01/2022):
+# 🟩v2.2.0 (25/01/2022):
+
+> This one used to be called `v3.1.1`, but that really doesn't fit the currently established versioning scheme.
 
 ### New Settings:
-- Added a new extra move, rolling from Super Mario Odyssey!
+- Added the "Odyssey Rolling" setting.
 
 ### Other Additions:
 - [Added partial support for MacOS](https://github.com/MorsGames/sm64plus/pull/51) thanks to [IlFalco1992](https://github.com/IlFalco1992). Please note that at the moment there are no guides for manually building the game for macOS, and the support for macOS won't be officially maintained after the release of this version. If the support breaks at some point you're free to make your own PR to help fix the issue.
@@ -149,7 +149,7 @@
 
 # 🟥v2.0.0.1 (21/08/2021):
 
-> This one used to be called `v2.0.1`, but it really doesn't fit the proper version scheme.
+> This one used to be called `v2.0.1`, but that really doesn't fit the currently established versioning scheme.
 
 ### Fixes:
 - Fixed an issue where building would fail if the path contained the game had a space in it.
@@ -185,7 +185,7 @@ A TON of new settings and features were added in this update. All of them won't 
 
 # 🟨v1.1.4 (07/06/2021):
 
-> This one used to be called `v1.1.3.3`, but it really doesn't fit the proper version scheme.
+> This one used to be called `v1.1.3.3`, but that really doesn't fit the currently established versioning scheme.
 
 ### Fixes:
 - Fixed the underwater shells disappearing after getting grabbed.
@@ -195,9 +195,11 @@ A TON of new settings and features were added in this update. All of them won't 
 
 # 🟥v1.1.3.2 (01/05/2021):
 
+### Other Additions:
+- [Allowed passing the gfx directory as a command line argument on Linux](https://github.com/MorsGames/sm64plus/pull/25), thanks to [coolreader18](https://github.com/coolreader18).
+
 ### Fixes:
 - [Fixed the use of non-portable printf, which caused the textures not to load under certain Linux distros](https://github.com/MorsGames/sm64plus/pull/24), thanks to [ioncorimenia](https://github.com/ioncorimania).
-- [Allowed passing the gfx directory as a command line argument on Linux](https://github.com/MorsGames/sm64plus/pull/25), thanks to [coolreader18](https://github.com/coolreader18).
 - [Fixed the game not properly exiting on Linux.](https://github.com/sm64-port/sm64-port/pull/35), thanks to [baosen](https://github.com/baosen).
 
 
@@ -226,6 +228,7 @@ A TON of new settings and features were added in this update. All of them won't 
 ### Other:
 - This update also introduces the hidden "XL Mode" setting, as well as a hidden feature in the "Restore Mother Penguin's Sad Eyes" setting. Both are easter eggs that were removed in the next major release.
 
+
 # 🟥v1.1.2.1 (14/04/2021):
 
 ### Fixes:
@@ -239,7 +242,7 @@ A TON of new settings and features were added in this update. All of them won't 
 - Added "Moon Jump" as a debug setting.
 
 ### Changes:
-- Changed the "Nearest Neighbor Filtering" setting to "Texture Filtering", which includes 3-point filtering as an option as well.
+- Changed the "Nearest Neighbor Filtering" setting to "Texture Filtering", which now includes 3-point filtering as an option as well.
 - Made it so that missing textures now use a black and purple checkerboard pattern, similar to the launcher.
   
 ### Fixes:
@@ -298,7 +301,9 @@ A TON of new settings and features were added in this update. All of them won't 
 - Fixed various other issues.
 
 
-# 🟨v1.0.1 (06/04/2021):
+# 🟥v1.0.0.1 (06/04/2021):
+
+> This one used to be called `v1.0.1`, but that really doesn't fit the currently established versioning scheme.
 
 ### Fixes:
 - Fixed certain enemies (like Pokeys and Goomba triplets) not spawning when the draw distance is disabled.
