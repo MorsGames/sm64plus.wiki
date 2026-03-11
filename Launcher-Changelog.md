@@ -1,3 +1,8 @@
+# 🟦v4.0.0 (11/03/2026):
+
+There's so much here different that I didn't even bother writing a changelog. I will fix this oversight one day.
+
+
 # 🟦v3.0.0 (18/11/2022):
 
 ### Additions:
