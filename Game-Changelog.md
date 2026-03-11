@@ -1,4 +1,4 @@
-# 🟩v4.0.0 (11/03/2026):
+# 🟦v4.0.0 (11/03/2026):
 
 ## New Settings:
 - Added the "V-Sync" setting to prevent screen tearing.
